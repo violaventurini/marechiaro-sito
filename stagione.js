@@ -9,6 +9,7 @@
    ============================================================ */
 var STAGIONE_CHIUSA = true;
 var EVENTI = [];
+if (!STAGIONE_CHIUSA) document.documentElement.classList.add('stagione-aperta');
 
 (function(){
   var WA = 'https://wa.me/393484059720?text=';

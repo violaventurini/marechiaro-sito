@@ -794,3 +794,9 @@ main:has(#gioco) .racconto__testo{text-align:center;margin-inline:auto}main:has(
 .sez .menu-racconto h2{font-family:var(--serif);font-weight:500;font-size:clamp(1.9rem,3.4vw,2.7rem);line-height:1.1;margin:0 0 1rem}
 .sez .menu-racconto p{line-height:1.8;margin:0 0 1.1rem;color:var(--ch-tenue,#6E6862)}
 .sez .menu-racconto a{color:var(--ch-inchiostro,#24211F);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+
+/* ============ AVVISO STAGIONE CHIUSA (home) — sparisce da solo con STAGIONE_CHIUSA = false in stagione.js ============ */
+.hero__stagione{display:block;width:fit-content;max-width:100%;align-self:flex-start;margin:1rem 0 .4rem;padding:.4rem .95rem;line-height:1.35;border-radius:99px;font-size:.92rem;letter-spacing:.02em;color:#fff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.ch-riquadro .ch-inverno{font-size:.95rem;color:var(--ch-corallo,#B5322A);margin:-.2rem 0 1rem}
+html.stagione-aperta .solo-inverno{display:none!important}
+@media(max-width:480px){.hero__stagione{font-size:.8rem}}
