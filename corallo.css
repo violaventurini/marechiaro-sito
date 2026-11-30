@@ -800,3 +800,30 @@ main:has(#gioco) .racconto__testo{text-align:center;margin-inline:auto}main:has(
 .ch-riquadro .ch-inverno{font-size:.95rem;color:var(--ch-corallo,#B5322A);margin:-.2rem 0 1rem}
 html.stagione-aperta .solo-inverno{display:none!important}
 @media(max-width:480px){.hero__stagione{font-size:.8rem}}
+
+/* ============ PAGINE PER OCCASIONE (compleanno, laurea, aziendali, nubilato) ============ */
+.testata .azioni{margin-top:1.6rem}
+.occ-foto{margin:0 0 clamp(1rem,3vw,2rem)}
+.occ-foto img{display:block;width:100%;height:clamp(260px,46vw,520px);object-fit:cover;border-radius:4px}
+.occ-tappe{display:grid;gap:0;border-top:1px solid var(--ch-filo,#E7E1D8)}
+@media(min-width:860px){.occ-tappe{grid-template-columns:repeat(3,1fr);column-gap:3rem}}
+.occ-tappa{padding:1.8rem 0;border-bottom:1px solid var(--ch-filo,#E7E1D8)}
+.occ-tappa .n{font-size:.8rem;letter-spacing:.14em;color:var(--ch-corallo,#B5322A)}
+.occ-tappa h3{font-family:var(--serif);font-style:italic;font-weight:500;font-size:1.75rem;line-height:1.1;margin:.5rem 0 .6rem}
+.occ-tappa p{line-height:1.75;margin:0;color:var(--ch-tenue,#6E6862)}
+.occ-perche__in{display:grid;gap:1.6rem}
+@media(min-width:860px){.occ-perche__in{grid-template-columns:1fr 1.4fr;column-gap:4rem;align-items:start}}
+.occ-perche__in p{line-height:1.85;margin:0 0 1.1rem}
+.occ-tutte{margin:1.8rem 0 0}
+.chiusura .occ-inverno{font-size:.95rem;opacity:.85;margin:.6rem auto 1.6rem}
+.ch-occasioni li:has(a){padding:0;transition:border-color .3s,background .3s}
+.ch-occasioni li a{display:block;padding:.45rem .9rem;color:inherit;text-decoration:none}
+.ch-occasioni li:has(a):hover{border-color:var(--ch-corallo,#B5322A);background:#fff}
+/* percorso (briciole) e scorrimento morbido */
+.briciole{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;font-size:.85rem;margin:0 0 1.2rem;color:var(--ch-tenue,#6E6862)}
+.briciole a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px}
+.briciole a:hover{color:var(--ch-corallo,#B5322A)}
+.briciole [aria-current]{color:var(--ch-inchiostro,#24211F)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+html{scroll-padding-top:90px}
+.righe .riga{transition:background .3s,padding .3s}

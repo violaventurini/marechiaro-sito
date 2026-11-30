@@ -74,11 +74,11 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://marechiaroostia.it/menu-colazione"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://marechiaroostia.it/en/menu-breakfast"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://marechiaroostia.it/menu-colazione"/></url>
-  <url><loc>https://marechiaroostia.it/feste-gruppi</loc><lastmod>2026-11-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+  <url><loc>https://marechiaroostia.it/feste-gruppi</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://marechiaroostia.it/feste-gruppi"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://marechiaroostia.it/en/groups"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://marechiaroostia.it/feste-gruppi"/></url>
-  <url><loc>https://marechiaroostia.it/en/groups</loc><lastmod>2026-11-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+  <url><loc>https://marechiaroostia.it/en/groups</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://marechiaroostia.it/feste-gruppi"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://marechiaroostia.it/en/groups"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://marechiaroostia.it/feste-gruppi"/></url>
@@ -124,4 +124,36 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://marechiaroostia.it/gioco"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://marechiaroostia.it/en/game"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://marechiaroostia.it/gioco"/></url>
+  <url><loc>https://marechiaroostia.it/compleanno-sul-mare</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marechiaroostia.it/compleanno-sul-mare"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marechiaroostia.it/en/birthday-party-by-the-sea"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marechiaroostia.it/compleanno-sul-mare"/></url>
+  <url><loc>https://marechiaroostia.it/en/birthday-party-by-the-sea</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marechiaroostia.it/compleanno-sul-mare"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marechiaroostia.it/en/birthday-party-by-the-sea"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marechiaroostia.it/compleanno-sul-mare"/></url>
+  <url><loc>https://marechiaroostia.it/festa-di-laurea</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marechiaroostia.it/festa-di-laurea"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marechiaroostia.it/en/graduation-party"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marechiaroostia.it/festa-di-laurea"/></url>
+  <url><loc>https://marechiaroostia.it/en/graduation-party</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marechiaroostia.it/festa-di-laurea"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marechiaroostia.it/en/graduation-party"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marechiaroostia.it/festa-di-laurea"/></url>
+  <url><loc>https://marechiaroostia.it/cene-aziendali</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marechiaroostia.it/cene-aziendali"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marechiaroostia.it/en/corporate-dinners"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marechiaroostia.it/cene-aziendali"/></url>
+  <url><loc>https://marechiaroostia.it/en/corporate-dinners</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marechiaroostia.it/cene-aziendali"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marechiaroostia.it/en/corporate-dinners"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marechiaroostia.it/cene-aziendali"/></url>
+  <url><loc>https://marechiaroostia.it/addio-al-nubilato</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marechiaroostia.it/addio-al-nubilato"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marechiaroostia.it/en/hen-party"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marechiaroostia.it/addio-al-nubilato"/></url>
+  <url><loc>https://marechiaroostia.it/en/hen-party</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marechiaroostia.it/addio-al-nubilato"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marechiaroostia.it/en/hen-party"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marechiaroostia.it/addio-al-nubilato"/></url>
 </urlset>
